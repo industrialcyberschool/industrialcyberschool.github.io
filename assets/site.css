@@ -13,6 +13,7 @@ h1{font-size:clamp(52px,9vw,104px)} .amber{color:#FFB000}
 h2{font-size:32px;font-weight:600;line-height:1.2;margin:56px 0 12px} h3{font-size:23px;font-weight:600;line-height:1.25;margin:0 0 6px}
 .lead{font-size:23px;max-width:720px;color:#F3F4F6} .muted{color:#8A96A3}
 .label{font-family:Plex;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:14px;color:#8A96A3}
+main p,main li,main td{overflow-wrap:anywhere}
 code,.mono{font-family:Plex;font-size:.9em}
 .btns{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
 .btn{display:inline-block;padding:12px 22px;border:2px solid #8A96A3;border-radius:8px;font-weight:600;text-decoration:none}
@@ -36,7 +37,7 @@ tr.season th{font-size:14px;color:#F3F4F6;background:#262D35;padding-top:12px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px 40px} .grid2 h2{margin-top:48px}
 ul.plain{padding-left:20px} ul.plain li{margin:4px 0}
 .skip{position:absolute;left:-9999px;top:8px;background:#F3F4F6;color:#15191E;padding:8px 14px;border-radius:6px;z-index:10} .skip:focus{left:12px}
-h1.page{font-size:clamp(48px,8vw,72px);margin-top:56px}
+h1.page{font-family:Barlow;font-weight:600;text-transform:none;line-height:1.1;font-size:clamp(38px,6vw,56px);margin:56px 0 10px}
 @media (max-width:700px){header.top .wrap{height:auto;padding-top:14px;padding-bottom:12px;flex-direction:column;align-items:flex-start;gap:10px}
  nav{gap:4px 18px} img.pathhead{display:none} .tablewrap table{font-size:15px} .tablewrap td:nth-child(4){min-width:84px} th,td{padding:8px 6px} body{font-size:18px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
