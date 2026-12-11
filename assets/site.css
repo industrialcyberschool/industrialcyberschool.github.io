@@ -25,7 +25,7 @@ code,.mono{font-family:Plex;font-size:.9em}
 .note{border-left:6px solid #1FB5A0;background:#262D35;padding:16px 20px;border-radius:0 10px 10px 0;margin:24px 0}
 table{width:100%;border-collapse:collapse;margin-top:16px;font-size:17px} th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #333C46;vertical-align:top}
 th{font-family:Plex;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#8A96A3}
-td.num{font-family:Plex;white-space:nowrap}
+td.num,th.num{font-family:Plex;white-space:nowrap} tbody th[scope=row]{font-size:inherit;font-weight:400;text-transform:none;letter-spacing:0;color:#F3F4F6}
 footer{border-top:1px solid #333C46;margin-top:80px;padding:30px 0 50px;color:#8A96A3;font-size:16px} footer a{color:#8A96A3}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 img.pathhead{width:100%;height:auto;border-radius:12px;display:block;margin:40px 0 10px}
@@ -44,5 +44,5 @@ h1.page{font-family:Barlow;font-weight:600;text-transform:none;line-height:1.1;f
  .tablewrap tbody tr:not(.season){display:grid;grid-template-columns:3.6em 1fr auto;border-bottom:1px solid #333C46}
  .tablewrap tbody tr:not(.season) td{border:0} .tablewrap td:nth-child(4){grid-column:2/4;padding-top:0;color:#8A96A3;min-width:0}
  .tablewrap tr.season{display:block} .tablewrap tr.season th{display:block}}
-@media print{body{background:#fff;color:#000} a,footer a{color:#000} header nav,.btns,.skip,.end{display:none} .note,.status,.card{background:none;border-color:#999;color:#000} .muted,.label,th,footer{color:#333} .hero{background:none;padding:20px 0}}
+@media print{html,body{background:#fff;color:#000} tr.season th{background:none;color:#000;border-bottom:2px solid #000} .lead,h1,h2,h3,strong,.amber{color:#000} header.top img{filter:invert(1) hue-rotate(180deg)} img.pathhead,picture{display:none} a,footer a{color:#000} header nav,.btns,.skip,.end{display:none} .note,.status,.card{background:none;border-color:#999;color:#000} .muted,.label,th,footer{color:#333} .hero{background:none;padding:20px 0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
