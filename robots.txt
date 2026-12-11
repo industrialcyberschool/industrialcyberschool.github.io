@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://industrialcyberschool.com/sitemap.xml
