@@ -1,6 +1,6 @@
 
 @font-face{font-family:Barlow;src:url(/assets/fonts/Barlow-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Barlow;src:url(/assets/fonts/Barlow-SemiBold.woff2) format('woff2');font-weight:600;font-display:swap}@font-face{font-family:BarlowC;src:url(/assets/fonts/BarlowCondensed-Bold.woff2) format('woff2');font-weight:700;font-display:swap}@font-face{font-family:Plex;src:url(/assets/fonts/IBMPlexMono-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Plex;src:url(/assets/fonts/IBMPlexMono-SemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
-*{box-sizing:border-box}
+:root{color-scheme:dark} *{box-sizing:border-box}
 body{margin:0;background:#15191E;color:#F3F4F6;font:400 19px/1.6 Barlow,system-ui,sans-serif}
 a{color:#F3F4F6;text-decoration-color:#8A96A3;text-underline-offset:3px} a:hover{text-decoration-color:#F3F4F6}
 :focus-visible{outline:3px solid #FFB000;outline-offset:3px}
@@ -13,7 +13,7 @@ h1{font-size:clamp(52px,9vw,104px)} .amber{color:#FFB000}
 h2{font-size:32px;font-weight:600;line-height:1.2;margin:56px 0 12px} h3{font-size:23px;font-weight:600;line-height:1.25;margin:0 0 6px}
 .lead{font-size:23px;max-width:720px;color:#F3F4F6} .muted{color:#8A96A3}
 .label{font-family:Plex;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:14px;color:#8A96A3}
-main p,main li,main td{overflow-wrap:anywhere}
+main p,main li,main td{overflow-wrap:break-word} main p a{overflow-wrap:anywhere}
 code,.mono{font-family:Plex;font-size:.9em}
 .btns{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
 .btn{display:inline-block;padding:12px 22px;border:2px solid #8A96A3;border-radius:8px;font-weight:600;text-decoration:none}
@@ -40,4 +40,9 @@ ul.plain{padding-left:20px} ul.plain li{margin:4px 0}
 h1.page{font-family:Barlow;font-weight:600;text-transform:none;line-height:1.1;font-size:clamp(38px,6vw,56px);margin:56px 0 10px}
 @media (max-width:700px){header.top .wrap{height:auto;padding-top:14px;padding-bottom:12px;flex-direction:column;align-items:flex-start;gap:10px}
  nav{gap:4px 18px} img.pathhead{display:none} .tablewrap table{font-size:15px} .tablewrap td:nth-child(4){min-width:84px} th,td{padding:8px 6px} body{font-size:18px}}
+@media (max-width:480px){.tablewrap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .tablewrap tbody tr:not(.season){display:grid;grid-template-columns:3.6em 1fr auto;border-bottom:1px solid #333C46}
+ .tablewrap tbody tr:not(.season) td{border:0} .tablewrap td:nth-child(4){grid-column:2/4;padding-top:0;color:#8A96A3;min-width:0}
+ .tablewrap tr.season{display:block} .tablewrap tr.season th{display:block}}
+@media print{body{background:#fff;color:#000} a,footer a{color:#000} header nav,.btns,.skip,.end{display:none} .note,.status,.card{background:none;border-color:#999;color:#000} .muted,.label,th,footer{color:#333} .hero{background:none;padding:20px 0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
