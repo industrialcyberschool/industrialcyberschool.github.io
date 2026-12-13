@@ -1,6 +1,8 @@
 {
   "name": "Industrial Cyber School",
   "short_name": "ICS School",
+  "id": "/",
+  "start_url": "/",
   "icons": [
     {
       "src": "icon-192.png",
@@ -12,11 +14,15 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "theme_color": "#15191E",
   "background_color": "#15191E",
-  "display": "standalone",
-  "id": "/",
-  "start_url": "/"
+  "display": "standalone"
 }
