@@ -197,4 +197,4 @@ footer .btn.coffee:hover{text-decoration:none}
  a,footer a{color:#000} header nav,.btns,.skip,.end{display:none} .note,.status,.card,.mod,.feature,.made,.facts{background:none;border-color:#999;color:#000}
  .muted,.label,th,footer,.feature p,.mod .meta{color:#333} .hero{background:none} .hero .wrap{padding:20px 0;display:block}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important} a.card:hover{transform:none}}
-.bar .r{width:50.0%} .bar .p{width:9.3%}
+.bar .r{width:59.3%} .bar .p{width:13.0%}
