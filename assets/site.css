@@ -16,10 +16,15 @@ nav.main{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px}
 nav.main a{white-space:nowrap;font-weight:600;font-size:17px;text-decoration:none;color:var(--steel)} nav.main a:hover,nav.main a[aria-current]{color:var(--paper)}
 nav.main a.yt{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1.5px solid var(--line);border-radius:999px;color:var(--paper)}
 nav.main a.yt:hover{border-color:var(--steel)} nav.main a.yt small{font:600 11px Plex;letter-spacing:.08em;text-transform:uppercase;color:var(--steel)}
+.navs{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px 26px}
+nav.lang{display:flex;align-items:center;gap:6px;font:600 13px/1 Plex;letter-spacing:.08em}
+nav.lang a{text-decoration:none;color:var(--steel);padding:6px 4px;border-bottom:2px solid transparent} nav.lang a:hover{color:var(--paper)}
+nav.lang a[aria-current]{color:var(--paper);border-bottom-color:var(--teal)} nav.lang .sep{color:var(--line)}
 
 /* type */
 h1,.display{font-family:BarlowC;font-weight:700;text-transform:uppercase;line-height:.9;margin:0;letter-spacing:.005em}
-h1{font-size:clamp(56px,8.4vw,112px)} .amber{color:var(--amber)}
+h1{font-size:clamp(56px,8.4vw,112px)} .amber{color:var(--amber)} .nw{white-space:nowrap}
+html[lang=de] .hero h1{font-size:clamp(46px,6.6vw,92px)}
 h2{font-size:34px;font-weight:600;line-height:1.15;margin:56px 0 12px;letter-spacing:-.005em} h3{font-size:22px;font-weight:600;line-height:1.25;margin:0 0 6px}
 h2.sec{font-family:BarlowC;font-weight:700;text-transform:uppercase;font-size:clamp(38px,5vw,56px);line-height:.95;margin:0 0 14px;letter-spacing:.01em}
 .lead{font-size:22px;line-height:1.5;max-width:720px;color:var(--paper)} .muted{color:var(--steel)}
@@ -173,7 +178,7 @@ footer .btn.coffee:hover{text-decoration:none}
  .features{grid-template-columns:repeat(2,1fr)} .made{grid-template-columns:1fr;gap:32px;padding:32px}
  .seasons{grid-template-columns:repeat(3,1fr);row-gap:30px} .fgrid{grid-template-columns:repeat(3,1fr)} .fgrid>div:first-child{grid-column:1/-1}}
 @media (max-width:760px){header.top .wrap{flex-direction:column;align-items:flex-start;gap:12px;padding-top:14px;padding-bottom:14px}
- header.top img{height:42px} nav.main{gap:8px 18px} nav.main a{font-size:16px}
+ header.top img{height:42px} nav.main{gap:8px 18px} nav.main a{font-size:16px} .navs{justify-content:flex-start;gap:10px 18px}
  .wrap{padding:0 20px} body{font-size:18px} .intro,.split{grid-template-columns:1fr} section.band{padding-top:76px}
  .facts{grid-template-columns:repeat(2,1fr)} .facts li{border-left:0!important;border-top:1px solid var(--line)} .facts li:nth-child(-n+2){border-top:0} .facts li:nth-child(even){border-left:1px solid var(--line)!important}
  .facts li:last-child{grid-column:1/-1} .facts .num{font-size:38px} .facts li{padding:18px}

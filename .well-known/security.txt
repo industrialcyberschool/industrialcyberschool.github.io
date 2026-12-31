@@ -1,4 +1,4 @@
 Contact: mailto:hello@industrialcyberschool.com
 Expires: 2027-11-11T00:00:00Z
-Preferred-Languages: en
+Preferred-Languages: en, de
 Canonical: https://industrialcyberschool.com/.well-known/security.txt
